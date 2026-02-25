@@ -1,0 +1,196 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<!--
+Created by Alight Motion (http://alightmotion.com)
+Exported: 2026-02-25 05:06 PM
+6.2.48 (852)
+-->
+<scene title="SOLENOX text" width="1080" height="1350" exportWidth="1080" exportHeight="1350" bgcolor="#FF00B140" totalTime="20033" fps="60" modifiedTime="1772039198338" amver="852" ffver="107" am="com.alightcreative.motion/6.2.48" amplatform="ios" precompose="dynamicResolution" retime="freeze">
+  <media uri="am-internal:///EB08C93B6B2D3E074FA7C82FF2DAAE289611B497.png" filename="EB08C93B6B2D3E074FA7C82FF2DAAE289611B497.PNG" title=" Copy" type="image/png" size="623243" sig="EB08C93B6B2D3E074FA7C82FF2DAAE289611B497" infoUpdated="1772039198326"/>
+  <bookmark t="687"/>
+  <bookmark t="4270"/>
+  <embedScene id="102359218" label="Group 1" startTime="0" endTime="20033" fillType="intrinsic">
+    <transform>
+      <location value="545.670410,652.114990,0.000000"/>
+      <pivot value="0.000000,-557.265991"/>
+    </transform>
+    <fillColor value="#FF000000"/>
+    <scene title="" width="1457" height="1397" exportWidth="1920" exportHeight="1080" bgcolor="#00000000" totalTime="20033" fps="60" modifiedTime="0" amver="852" ffver="107" am="com.alightcreative.motion/6.2.48" amplatform="ios" precompose="dynamicResolution" retime="off">
+      <shape id="100009632" startTime="0" endTime="20033" speed="0.001" fillType="media" fillImage="am-internal:///EB08C93B6B2D3E074FA7C82FF2DAAE289611B497.png" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="336.531067,71.708252,0.000000"/>
+          <scale value="0.106234,0.106234"/>
+        </transform>
+        <property name="size" type="vec2" value="295.011871,675.000000"/>
+      </shape>
+      <shape id="100009633" label=" Copy" startTime="0" endTime="20033" speed="0.001" fillType="media" fillImage="am-internal:///EB08C93B6B2D3E074FA7C82FF2DAAE289611B497.png" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="1120.031128,78.208252,0.000000"/>
+          <scale value="0.106234,0.106234"/>
+        </transform>
+        <property name="size" type="vec2" value="295.011871,675.000000"/>
+      </shape>
+      <shape id="100009630" label="Rectangle 2" startTime="0" endTime="20033" speed="0.5552646" fillType="color" s=".rect">
+        <transform>
+          <location value="727.634705,153.708298,0.000000"/>
+          <scale value="0.987963,0.987963"/>
+        </transform>
+        <fillColor value="#FF000000"/>
+        <effect id="com.alightcreative.effects.simplestars2" locallyApplied="true">
+          <property name="blendMode" type="int" value="0"/>
+          <property name="brightness" type="float" value="5.000000"/>
+          <property name="scale" type="float" value="6.090000"/>
+          <property name="starCount" type="float" value="15.000000"/>
+          <property name="starFeather" type="float" value="3.300000"/>
+          <property name="starParallax" type="vec3">
+            <kf t="0.000720" v="-15.000000,21.000000,191.000000"/>
+            <kf t="0.899748" v="-15.000000,21.000000,10.000000"/>
+          </property>
+          <property name="starSize" type="float" value="3.024000"/>
+        </effect>
+        <path-stroke direction="centered" end-size="1.5">
+          <color value="#FFFFFFFF"/>
+          <size value="5.000000"/>
+        </path-stroke>
+        <property name="size" type="vec2" value="484.000000,54.000000"/>
+      </shape>
+      <text id="100009631" label="MOMENT BEFORE TRICK Copy" startTime="0" endTime="20030" speed="0.5" fillType="color" size="18.000000" font="imported?name=Coiny-Cyrillic.ttf" wrapWidth="981" align="center">
+        <transform>
+          <location value="727.634644,162.708298,0.000000"/>
+          <scale value="1.483455,1.971015"/>
+        </transform>
+        <effect id="com.alightcreative.effects.ridges2" locallyApplied="false">
+          <property name="color1" type="color" value="#FFFFFFFF"/>
+          <property name="color2" type="color">
+            <kf t="0.000809" v="#FFFF0000"/>
+            <kf t="0.110532" v="#FFFFFB00"/>
+            <kf t="0.215492" v="#FF1ED91E"/>
+            <kf t="0.308501" v="#FF00AAFF"/>
+            <kf t="0.521567" v="#FFFF00FF"/>
+            <kf t="0.641535" v="#FFFF0000"/>
+            <kf t="0.757818" v="#FFFFFB00"/>
+            <kf t="0.856219" v="#FF00AAFF"/>
+            <kf t="0.942667" v="#FFFF00FF"/>
+            <kf t="0.999281" v="#FF3D4CF5"/>
+          </property>
+          <property name="evolution" type="float">
+            <kf t="0.000180" v="4.490000"/>
+            <kf t="1.000000" v="9.200000"/>
+          </property>
+          <property name="intensity" type="float" value="1.500000"/>
+          <property name="octaves" type="float" value="1.000000"/>
+          <property name="parr" type="vec2" value="557.000000,0.000000"/>
+          <property name="scale" type="float" value="1.980000"/>
+          <property name="seed" type="float" value="1.970000"/>
+        </effect>
+        <effect id="com.alightcreative.effects.textspacing" locallyApplied="false">
+          <property name="letterspacing" type="float" value="0.150000"/>
+        </effect>
+        <effect id="com.alightcreative.effects.scaleassist" locallyApplied="true">
+          <property name="damp" type="float" value="0.000000"/>
+          <property name="scale" type="float" value="0.829000"/>
+        </effect>
+        <effect id="com.alightcreative.effects.longshadow2" locallyApplied="true">
+          <property name="alpha" type="float" value="1.000000"/>
+          <property name="size" type="float" value="0.005000"/>
+        </effect>
+        <effect id="com.alightcreative.internal.smoothbevel" locallyApplied="false">
+          <property name="angle_d" type="float" value="360.000000"/>
+          <property name="angle_s" type="float" value="0.000000"/>
+          <property name="radius" type="float" value="4.000000"/>
+        </effect>
+        <shadow direction="outside">
+          <size value="6.000000"/>
+          <hardness value="1.000000"/>
+          <offset value="0.000000,0.000000"/>
+        </shadow>
+        <content>MOMENT BEFORE TWIST</content>
+</text>
+      <embedScene link="64E12994-C714-4E7F-B62A-843E7F69421C" id="100009636" label="Group 1 Copy" startTime="500" endTime="19498" fillType="intrinsic">
+        <transform>
+          <location value="733.360962,679.019470,0.000000"/>
+          <scale value="0.472682,0.472682"/>
+        </transform>
+        <property name="💀" type="string">💀</property>
+        <scene title="Group 1 Copy" width="2160" height="2700" exportWidth="1920" exportHeight="1080" bgcolor="#00000000" totalTime="18999" fps="60" modifiedTime="1769937514142" amver="852" ffver="107" am="com.alightcreative.motion/6.2.48" amplatform="ios" precompose="dynamicResolution" type="element" retime="freeze">
+          <text id="102359216" label="💀" startTime="0" endTime="18999" speed="0.001" fillType="color" size="18.000000" font="googlefonts?name=Roboto&amp;weight=400" wrapWidth="129" align="center">
+            <transform>
+              <location>
+                <kf t="0.013159" v="1963.641846,397.676758,0.000000"/>
+                <kf t="0.986894" v="1963.641846,397.676758,0.000000"/>
+                <kf t="0.500026" v="1167.641846,397.676758,0.000000"/>
+              </location>
+              <scale value="3.501271,3.501271"/>
+            </transform>
+            <fillColor value="#FF7F7F7F"/>
+            <shadow direction="outside">
+              <size value="8.000000"/>
+              <hardness value="1.000000"/>
+              <offset value="0.000000,0.000000"/>
+            </shadow>
+            <content>💀</content>
+</text>
+          <text id="102359217" label="💀 Copy" startTime="0" endTime="18999" speed="0.001" fillType="color" size="18.000000" font="googlefonts?name=Roboto&amp;weight=400" wrapWidth="129" align="center">
+            <transform>
+              <location>
+                <kf t="0.013159" v="165.267517,397.676758,0.000000"/>
+                <kf t="0.986894" v="165.267517,397.676758,0.000000"/>
+                <kf t="0.500026" v="996.267578,397.676758,0.000000"/>
+              </location>
+              <scale value="3.501271,3.501271"/>
+            </transform>
+            <fillColor value="#FF7F7F7F"/>
+            <shadow direction="outside">
+              <size value="8.000000"/>
+              <hardness value="1.000000"/>
+              <offset value="0.000000,0.000000"/>
+            </shadow>
+            <content>💀</content>
+</text>
+</scene>
+</embedScene>
+</scene>
+</embedScene>
+  <shape id="100009563" startTime="0" endTime="5790" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,960.000000,0.000000"/>
+      <scale value="5.400000,6.750000"/>
+      <opacity value="0.697266"/>
+    </transform>
+    <fillColor value="#FF8399FE"/>
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false"/>
+    <effect id="com.alightcreative.effects.colorize" locallyApplied="false">
+      <property name="tint" type="vec3" value="24.228004,0.014621,0.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.satvib" locallyApplied="false">
+      <property name="saturation" type="float" value="0.750000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="false">
+      <property name="exposure" type="float" value="-0.050000"/>
+    </effect>
+    <property name="size" type="vec2" value="100.000000,9999.000000"/>
+  </shape>
+  <shape id="100009564" label="Rectangle 2" startTime="0" endTime="5790" speed="1.105626" fillType="color" blending="subtract" s=".rect">
+    <transform>
+      <location value="540.000000,960.000000,0.000000"/>
+      <scale value="5.400000,0.357243"/>
+    </transform>
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false"/>
+    <effect id="com.alightcreative.effects.sharpen" locallyApplied="false">
+      <property name="strength" type="float" value="2.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="false">
+      <property name="strength" type="float" value="0.220000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="false">
+      <property name="exposure" type="float" value="-0.750000"/>
+    </effect>
+    <property name="size" type="vec2" value="100.000000,7519.875000"/>
+  </shape>
+  <shape id="100009565" label="Rectangle 2 Copy" startTime="0" endTime="5790" speed="1.105626" fillType="color" blending="overlay" s=".rect">
+    <transform>
+      <location value="540.000000,960.001099,0.000000"/>
+      <scale value="5.400000,6.749999"/>
+    </transform>
+    <property name="size" type="vec2" value="100.000000,8492.837891"/>
+  </shape>
+</scene>
